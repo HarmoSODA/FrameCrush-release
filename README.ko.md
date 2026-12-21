@@ -11,14 +11,24 @@ FrameCrush는 휴대폰에 저장된 영상을 재생하는 Android 앱입니다
 [출시 버전](https://github.com/HarmoSODA/FrameCrush-release/releases) · [문제 신고](https://github.com/HarmoSODA/FrameCrush-release/issues) · [HyperVideo](https://github.com/HarmoSODA/HyperVideo-release)
 
 <p align="center">
-  <img src="assets/frame.jpg" width="44%" alt="저장한 순간과 네 가지 분류 바로 가기가 보이는 홈 화면">
-  &nbsp;&nbsp;
-  <img src="assets/shelf.jpg" width="27%" alt="그룹별 분류와 직접 설정한 표지가 있는 보관함">
+  <img src="assets/frame.jpg" width="30%" alt="저장한 순간과 하단 플로팅 바가 보이는 홈 화면">
+  &nbsp;
+  <img src="assets/shelf.jpg" width="30%" alt="그룹별 앨범과 분류 추가 버튼이 있는 보관함">
+  &nbsp;
+  <img src="assets/moments.jpg" width="30%" alt="저장한 순간의 시간과 메모">
 </p>
+
+## v2.2.011 사용 안내
+
+화면은 예시 영상으로 촬영했습니다. 홈이나 보관함 오른쪽 위의 **＋**를 눌러 영상을 가져오세요. 하단 플로팅 바 옆의 돋보기를 누르면 검색할 수 있습니다. 보관함에서 좌우로 넘기면 선택한 탭이 화면 안으로 이동합니다.
+
+[업데이트 내역 보기 · 중국어](release-notes/v2.2.011.md)
 
 ## 앱 설치
 
-현재 비공개 테스트 중이며 공개된 APK는 아직 없습니다. 공개 버전이 나오면 [Releases](https://github.com/HarmoSODA/FrameCrush-release/releases)에서 원하는 버전을 선택하고 **Assets** 아래의 `.apk` 파일을 내려받아 Android 기기에서 여세요. **Download ZIP**에는 문서와 이미지만 들어 있습니다.
+[출시 버전](https://github.com/HarmoSODA/FrameCrush-release/releases)에서 **Assets**에 있는 `.apk` 파일을 내려받아 Android 기기에서 여세요. APK가 없다면 아직 공개된 설치 파일이 없는 상태입니다. **Download ZIP**에는 문서와 이미지만 들어 있습니다.
+
+**设置 → 关于 → 手动查看新版本**을 누르면 외부 앱에서 GitHub가 열립니다. FrameCrush는 앱 내에서 업데이트를 확인하거나 다운로드 또는 설치하지 않습니다.
 
 ## 영상 가져오기와 분류
 
@@ -53,7 +63,7 @@ FrameCrush는 휴대폰에 저장된 영상을 재생하는 Android 앱입니다
 이 공개 저장소는 사용 안내와 배포 정보를 제공합니다. **앱 소스 코드는 비공개입니다.** 아래 절차는 전체 소스 프로젝트에 접근할 수 있는 개발자를 위한 안내입니다.
 
 1. Android Studio에서 `settings.gradle.kts`와 Gradle Wrapper가 있는 프로젝트 루트를 여세요. `:framecrush`, `:core`, `:shared-ui`를 포함한 전체 프로젝트가 필요합니다.
-2. Android SDK Platform 37을 설치하고 SDK 경로를 설정하세요. 프로젝트는 Gradle Wrapper 9.6.0을 사용하며 Gradle 데몬은 JDK 25를 사용하도록 설정되어 있습니다. 첫 동기화 시 캐시에 없는 의존성을 받으려면 인터넷 연결이 필요합니다.
+2. Android SDK Platform 37.2를 설치하고 SDK 경로를 설정하세요. 프로젝트는 Gradle Wrapper 9.6.0을 사용하며 Gradle 데몬은 JDK 25를 사용하도록 설정되어 있습니다. 첫 동기화 시 캐시에 없는 의존성을 받으려면 인터넷 연결이 필요합니다.
 3. 프로젝트 루트에서 다음 명령을 실행하세요. 첫 번째 명령은 디버그 APK를 빌드하고 두 번째 명령은 단위 테스트와 Android Lint를 실행합니다.
 
 **Windows PowerShell**

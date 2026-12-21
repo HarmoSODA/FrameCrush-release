@@ -11,14 +11,24 @@ FrameCrush is a local video player for Android. File a concert clip under both t
 [Releases](https://github.com/HarmoSODA/FrameCrush-release/releases) · [Report an issue](https://github.com/HarmoSODA/FrameCrush-release/issues) · [HyperVideo](https://github.com/HarmoSODA/HyperVideo-release)
 
 <p align="center">
-  <img src="assets/frame.jpg" width="44%" alt="Home screen with a saved moment and four shortcuts">
-  &nbsp;&nbsp;
-  <img src="assets/shelf.jpg" width="27%" alt="Library showing group categories and custom cover art">
+  <img src="assets/frame.jpg" width="30%" alt="FrameCrush home with the spotlight carousel and floating navigation">
+  &nbsp;
+  <img src="assets/shelf.jpg" width="30%" alt="Library showing group albums and the new category button">
+  &nbsp;
+  <img src="assets/moments.jpg" width="30%" alt="Saved moments with timestamps and notes">
 </p>
+
+## Using v2.2.011
+
+The screenshots use demo clips. Tap **＋** at the top right of Home or Library to import videos. Tap the magnifying glass beside the floating navigation bar to search. Swipe between Library categories and the selected tab scrolls into view.
+
+[Release notes in Chinese](release-notes/v2.2.011.md)
 
 ## Get the app
 
-FrameCrush is in private testing. No public APK is available yet. When a build is published, open [Releases](https://github.com/HarmoSODA/FrameCrush-release/releases), choose a version, download the `.apk` under **Assets**, and open it on your Android device. **Download ZIP** contains only documentation and images.
+Open [Releases](https://github.com/HarmoSODA/FrameCrush-release/releases) and look for an `.apk` under **Assets**. Download it and open it on your Android device. If no APK is listed, a public build is not yet available. **Download ZIP** contains only documentation and images.
+
+To check for updates, choose **设置 → 关于 → 手动查看新版本**. This opens GitHub in an external app. FrameCrush does not check for, download or install updates itself.
 
 ## Add and organize videos
 
@@ -53,7 +63,7 @@ Press and hold a category cover to rename it or change its image. Batch rename (
 This public repository contains documentation and release information. **The application source is private.** These steps require access to the complete source project.
 
 1. Open the project root containing `settings.gradle.kts` and the Gradle Wrapper in Android Studio. Keep the full project, including `:framecrush`, `:core`, and `:shared-ui`.
-2. Install Android SDK Platform 37 and configure the SDK path. The project uses Gradle Wrapper 9.6.0 and specifies JDK 25 for the Gradle daemon. The first sync needs internet access for any uncached dependencies.
+2. Install Android SDK Platform 37.2 and configure the SDK path. The project uses Gradle Wrapper 9.6.0 and specifies JDK 25 for the Gradle daemon. The first sync needs internet access for any uncached dependencies.
 3. From the project root, run the first command to build a debug APK. The second runs unit tests and Android Lint.
 
 **Windows PowerShell**

@@ -11,14 +11,24 @@ FrameCrush は、スマートフォンに保存した動画を再生する Andro
 [リリース一覧](https://github.com/HarmoSODA/FrameCrush-release/releases) · [不具合を報告](https://github.com/HarmoSODA/FrameCrush-release/issues) · [HyperVideo](https://github.com/HarmoSODA/HyperVideo-release)
 
 <p align="center">
-  <img src="assets/frame.jpg" width="44%" alt="お気に入りの瞬間と 4 つのカテゴリーを表示したホーム画面">
-  &nbsp;&nbsp;
-  <img src="assets/shelf.jpg" width="27%" alt="グループごとにカバーを設定できるライブラリ">
+  <img src="assets/frame.jpg" width="30%" alt="お気に入りの瞬間とフローティングナビゲーションを表示したホーム画面">
+  &nbsp;
+  <img src="assets/shelf.jpg" width="30%" alt="ライブラリのグループ別アルバムとカテゴリー追加ボタン">
+  &nbsp;
+  <img src="assets/moments.jpg" width="30%" alt="保存した場面のタイムスタンプとメモ">
 </p>
+
+## v2.2.011 の使い方
+
+画面にはサンプル動画を使用しています。ホームまたはライブラリの右上にある **＋** から動画を取り込み、下部のナビゲーションバーの横にある虫眼鏡で検索できます。ライブラリで左右にスワイプすると、選んだタブが画面内に移動します。
+
+[更新内容を見る（中国語）](release-notes/v2.2.011.md)
 
 ## アプリの入手方法
 
-現在はクローズドテスト中で、APK はまだ一般公開していません。公開後は [Releases](https://github.com/HarmoSODA/FrameCrush-release/releases) でバージョンを選び、**Assets** にある `.apk` ファイルをダウンロードして Android 端末で開いてください。**Download ZIP** に含まれるのはドキュメントと画像のみです。
+[リリース一覧](https://github.com/HarmoSODA/FrameCrush-release/releases) から **Assets** にある `.apk` をダウンロードし、Android 端末で開いてください。APK が見当たらない場合は、まだ配布されていません。**Download ZIP** に含まれるのはドキュメントと画像のみです。
+
+**设置 → 关于 → 手动查看新版本** を選ぶと、外部アプリで GitHub が開きます。FrameCrush 自体は更新の確認やダウンロード、インストールを行いません。
 
 ## 動画を取り込んで整理する
 
@@ -53,7 +63,7 @@ FrameCrush は、スマートフォンに保存した動画を再生する Andro
 この公開リポジトリでは使い方とリリース情報を提供しています。**アプリのソースコードは非公開です。** 以下はソース一式にアクセスできる開発者向けの手順です。
 
 1. Android Studio で、`settings.gradle.kts` と Gradle Wrapper があるプロジェクトのルートを開きます。`:framecrush`、`:core`、`:shared-ui` を含むプロジェクト一式が必要です。
-2. Android SDK Platform 37 をインストールし、SDK のパスを設定します。プロジェクトは Gradle Wrapper 9.6.0 を使用し、Gradle デーモンには JDK 25 を指定しています。初回の同期時にキャッシュにない依存関係を取得するには、インターネット接続が必要です。
+2. Android SDK Platform 37.2 をインストールし、SDK のパスを設定します。プロジェクトは Gradle Wrapper 9.6.0 を使用し、Gradle デーモンには JDK 25 を指定しています。初回の同期時にキャッシュにない依存関係を取得するには、インターネット接続が必要です。
 3. プロジェクトのルートで以下のコマンドを実行します。1 行目はデバッグ用 APK のビルド、2 行目は単体テストと Android Lint の実行です。
 
 **Windows PowerShell**

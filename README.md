@@ -11,14 +11,24 @@
 [查看发布版本](https://github.com/HarmoSODA/FrameCrush-release/releases) · [反馈问题](https://github.com/HarmoSODA/FrameCrush-release/issues) · [HyperVideo](https://github.com/HarmoSODA/HyperVideo-release)
 
 <p align="center">
-  <img src="assets/frame.jpg" width="44%" alt="心动帧首页的心动一刻与四个分类入口">
-  &nbsp;&nbsp;
-  <img src="assets/shelf.jpg" width="27%" alt="片库里的团体分类与自定义封面">
+  <img src="assets/frame.jpg" width="30%" alt="心动帧首页的轮播封面、分类入口与悬浮底栏">
+  &nbsp;
+  <img src="assets/shelf.jpg" width="30%" alt="片库中按团体整理的视频和新建分类入口">
+  &nbsp;
+  <img src="assets/moments.jpg" width="30%" alt="心动一刻中的缩略图、时间点与备注">
 </p>
+
+## v2.2.011 操作指南
+
+截图使用演示视频。点首页或片库右上角的 **＋** 导入，点悬浮底栏右侧的放大镜搜索。片库里左右切换分类时，选中的标签会自动移入视野。
+
+[查看更新说明](release-notes/v2.2.011.md)
 
 ## 获取应用
 
-心动帧目前处于内测阶段，尚未提供公开 APK。以后有公开版本时，请在 [Releases](https://github.com/HarmoSODA/FrameCrush-release/releases) 选择对应版本，在 **Assets** 中下载 `.apk` 文件并在 Android 设备上打开。仓库的 **Download ZIP** 只包含文档和图片。
+请在 [Releases](https://github.com/HarmoSODA/FrameCrush-release/releases) 选择带有 APK 的版本，在 **Assets** 下载并打开 `.apk` 文件。如果列表中还没有安装包，说明暂未公开下载。仓库的 **Download ZIP** 只包含文档和图片。
+
+在「设置 → 关于 → 手动查看新版本」中，可通过外部应用打开 GitHub。心动帧不会自行联网检查、下载或安装更新。
 
 ## 第一次使用
 
@@ -53,7 +63,7 @@
 此公开仓库用于发布说明和使用指南，**不包含应用源码**。以下步骤适用于已取得完整源码的开发者。
 
 1. 在 Android Studio 打开包含 `settings.gradle.kts` 和 Gradle Wrapper 的工程根目录。保留 `:framecrush`、`:core` 和 `:shared-ui` 等模块。
-2. 安装 Android SDK Platform 37，配置 SDK 路径。工程使用 Gradle Wrapper 9.6.0，Gradle 守护进程指定 JDK 25。首次同步需要联网下载未缓存的依赖。
+2. 安装 Android SDK Platform 37.2，配置 SDK 路径。工程使用 Gradle Wrapper 9.6.0，Gradle 守护进程指定 JDK 25。首次同步需要联网下载未缓存的依赖。
 3. 在工程根目录执行下列命令。第一条生成调试包，第二条运行单元测试与 Android Lint。
 
 **Windows PowerShell**
